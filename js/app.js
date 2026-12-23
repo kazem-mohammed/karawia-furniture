@@ -137,7 +137,7 @@
   /* ---------- index: instagram strip ---------- */
   var ig = $("#igStrip");
   if (ig) {
-    var shots = ["ig-1", "ig-2", "ig-3", "ig-4", "ig-5", "ig-6"];
+    var shots = ["gram-1", "gram-2", "gram-3", "gram-4", "gram-5", "gram-6"];
     ig.innerHTML = shots.map(function (n) {
       return '<a href="https://www.instagram.com/karawia_furniture96/" target="_blank" rel="noopener" aria-label="حساب المعرض على إنستجرام">' +
         '<img src="img/' + n + '.webp" alt="صورة توضيحية من ديكور منزلي" loading="lazy"></a>';
